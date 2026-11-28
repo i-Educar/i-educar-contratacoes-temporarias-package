@@ -1,0 +1,9 @@
+{
+  "package": "i-educar-contratacoes-temporarias-package",
+  "composer": "buriti/i-educar-contratacoes-temporarias-package",
+  "version": "0.2.1",
+  "sha": "pending",
+  "full_sha": "pending",
+  "deployed_at": "2026-11-28T17:32:00Z",
+  "source": "github-actions"
+}

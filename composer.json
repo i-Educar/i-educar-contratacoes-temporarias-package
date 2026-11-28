@@ -1,7 +1,7 @@
 {
     "name": "buriti/i-educar-contratacoes-temporarias-package",
     "description": "Contratações temporárias (TR 5.15) para o i-Educar 2.12.",
-    "version": "0.2.0",
+    "version": "0.2.1",
     "type": "library",
     "license": "GPL-2.0-or-later",
     "keywords": [
